@@ -1,0 +1,317 @@
+    p {
+		font-family: 'Montserrat', sans-serif;
+		padding: 0;
+		margin: 0;
+	}
+	.wrapper {
+		height: 100vh;
+		width: 100%;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		/* background-color: #181E23; */
+		background-color: #063971;
+	}
+	.rezume {
+		width: 512px;
+		height: 768px;
+
+		background-color: blueviolet;
+		display: flex;
+		box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+	}
+	.left-side {
+		background-color: #DFE0D0;
+		max-width: 160px;
+		padding: 16px;
+	}
+	.photo img{
+		max-width: 128px;
+		box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+	}
+	#photo {
+		opacity: 0;
+	}
+	.right-side {
+		width: 100%;
+		display: flex;
+		flex-direction: column;
+	}
+	.top {
+		background-color: #181E23;
+		height: 168px;
+		width: 100%;
+	}
+	.surname, .name {
+		color: #FEFEFE;
+		font-size: 32px;
+		font-weight: 700;
+		padding: 16px 16px 0 16px;
+		margin: 0;
+	}
+	.name {
+		font-size: 24px;
+		padding: 0 16px;
+	}
+	.profession {
+        font-size: 12px;
+        font-weight: 500;
+        padding: 8px 16px 16px 16px;
+        color: #A0A180;
+	}
+	.bottom {
+		background-color: #FEFEFE;
+		height: 100%;
+        padding: 16px;
+	}
+
+    .contacts, .about, .skills, .qualities {
+        display: flex;
+        flex-direction: column;
+		margin: 9px 0;
+    }
+
+    .block__top {
+        display: flex;
+		padding-bottom: 8px;
+    }
+    .block__bottom-contact1, .block__bottom-contact2, .block__bottom-contact3 {
+        display: flex;
+		margin-left: 6px;
+    }
+	.block__top .img-wrapper {
+		width: 20px;
+		height: 20px;
+		background-color: #686A43;
+		border-radius: 20px;
+		display: flex;
+		justify-content: center;
+	}
+	.block__bottom .img-wrapper {
+		width: 20px;
+		height: 20px;
+	}
+	.right-side .block__bottom .img-wrapper {
+		height: 15px;
+	}
+	
+	.block__top-text {
+		display: flex;
+		align-items: center;
+		padding-left: 8px;
+		font-size: 16px;
+		font-weight: 700;
+	}
+	.block__bottom-text {
+		display: flex;
+		align-items: center;
+		font-size: 11px;
+	}
+	.about .block__bottom-text {
+		font-size: 8px;
+		max-width: 128px;
+	}
+	.qualities .block__bottom-text, .skills .block__bottom-text {
+		font-size: 9px;
+		max-width: 108px;
+	}
+
+	.block__bottom-check, .block__bottom-qualities, .block__bottom-courses {
+		display: flex;
+	}
+	
+	.icomoon-white:before {
+		font-size: 12px;
+		color: #fefefe;
+	}
+	.icomoon-black:before {
+		font-size: 10px;
+		color: #000;
+	}
+
+	.line, .line-green {
+		width: 100%;
+		height: 1px;
+		background-color: #686A43;
+	}
+	.line-green {
+		margin: 8px 0;
+	}
+
+	.block__bottom-organization, .block__bottom-education {
+		display: flex;
+		justify-content: space-between;
+		margin: 6px 0;
+	}
+
+	.organization-name, .education-name {
+		font-size: 14px;
+		font-weight: 700;
+		color: #000;
+	}
+	.organization-date, .education-date {
+		color: #A0A180;
+		font-size: 10px;
+		font-weight: 500;
+	}
+	.block__bottom-profession, .block__bottom-education {
+		margin-top: 4px;
+		color: #686A43;
+		font-weight: 700;
+		font-size: 12px;
+	}
+	.block__bottom-education {
+		font-size: 10px;
+
+	}
+	.block__bottom-list {
+		font-size: 8px;
+		margin: 6px 0 0 0;
+	}
+
+	.experience .icomoon-black {
+		margin-left: 5px;
+	}
+	.block__bottom-listdop {
+		font-size: 8px;
+		margin: 4px 0 0 0;
+	}
+	.block__bottom-listdop span {
+		font-weight: 700;
+	}
+
+	.contacts {
+		display: block;
+	}
+
+    .rezume {
+        /* transform:  scale(1.2, 1.2); */
+        transform:  scale(1.0, 1.0);
+    }
+
+
+	/* OTHER */
+
+
+
+	.startWindow {
+		display: flex;
+		z-index: 2;
+		height: 100%;
+		width: 100%;
+		position: fixed;		
+		color: #FEFEFE;
+	}
+
+	.startWindowLeft , .startWindowRight {
+		font-family: 'Montserrat', sans-serif;
+		height: 100vh;
+		flex: 1;
+		display: flex;
+		align-items: center;
+		flex-direction: column;
+		justify-content: center;
+		font-size: 36px;
+		font-weight: 500;
+		position: relative;
+	}
+	.startWindowLeftInner, .startWindowRightInner {
+		height: 166px;
+	}
+	.startWindowLeftInner{
+		display: flex;
+		flex-direction: column;
+		align-items: flex-end;
+	}
+	.startWindowLeft {
+		background-color: #063971;
+		align-items: flex-end;
+	}
+
+	.startWindowRight {
+		background-color: #063971;
+		align-items: flex-start;
+	}
+
+	#startText1 {
+		width: 124px;
+	}
+	#startText3 {
+		width: 118px;
+	}
+	#startText5 {
+		width: 134px;
+	}
+	#startText7 {
+		width: 97px;
+	}
+
+	#photo2 {
+		display: none;
+	}
+
+	@media (max-width: 512px) {
+		body {
+			background-color: #DFE0D0;
+		}
+
+		.rezume {
+			box-shadow: none;
+			width: 100%;
+			height: 100%;
+		}
+
+		.wrapper {
+			height: 100%;
+		}
+
+		/* .block__top-text {
+			font-size: 14px;
+		}
+
+		.organization-name, .education-name {
+			font-size: 12px;
+		} */
+
+	}
+
+	@media (max-width: 512px) {
+		#photo {
+			display: none;
+		}
+		#photo2 {
+			display: flex;
+			justify-content: center;
+			padding-bottom: 16px;
+		}
+		.rezume {
+			display: flex;
+        	flex-direction: column-reverse;
+		}
+		.about .block__bottom-text, .left-side {
+			max-width: none;
+		}
+		.top {
+			height: auto;
+		}
+		.photo img {
+			max-width: none;
+			/* width: 100%; */
+		}
+		.block__bottom-check, .block__bottom-qualities, .block__bottom-courses {
+			align-items: center;
+		}
+		.block__bottom-list, .block__bottom-listdop, #about-bottom, .qualities .block__bottom-text, .skills .block__bottom-text {
+			font-size: 12px;
+		}
+
+		.block__bottom-text {
+			font-size: 16px;
+		}
+		.qualities .block__bottom-text, .skills .block__bottom-text {
+			max-width: none;
+		}
+		.experience .icomoon-black {
+			width: 20px;
+		}
+	}
